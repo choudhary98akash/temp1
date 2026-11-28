@@ -1,0 +1,145 @@
+[
+  {
+    "file": "sahas-neev-classroom.jpg",
+    "title": "NEEV classroom",
+    "description": "The NEEV school inside its classroom — the learning space built through donated material and pro-bono design.",
+    "category": "Education",
+    "source": "https://www.sahasindia.org/",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 86379,
+    "local": "assets/img/sahas-neev-classroom.jpg"
+  },
+  {
+    "file": "sahas-neev-trainers.png",
+    "title": "Sunita with NEEV trainers",
+    "description": "Sunita Palita addressing the NEEV community of trainers.",
+    "category": "People",
+    "source": "https://www.sahasindia.org/getinvolved",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 708241,
+    "local": "assets/img/sahas-neev-trainers.png"
+  },
+  {
+    "file": "sahas-neev-group.jpg",
+    "title": "NEEV group",
+    "description": "A NEEV gathering from the organisation’s own archive.",
+    "category": "Education",
+    "source": "https://www.sahasindia.org/getinvolved",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 79210,
+    "local": "assets/img/sahas-neev-group.jpg"
+  },
+  {
+    "file": "sahas-satwik-archive.jpg",
+    "title": "SATWIK",
+    "description": "SATWIK, the kitchen and food project, from SAHAS’s own archive.",
+    "category": "Livelihood",
+    "source": "https://www.sahasindia.org/getinvolved",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 66527,
+    "local": "assets/img/sahas-satwik-archive.jpg"
+  },
+  {
+    "file": "sahas-mural.jpg",
+    "title": "Outside mural",
+    "description": "The mural outside the SAHAS workspace, photographed for the About page.",
+    "category": "Place",
+    "source": "https://www.sahasindia.org/aboutus",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 107797,
+    "local": "assets/img/sahas-mural.jpg"
+  },
+  {
+    "file": "sahas-project-1.jpg",
+    "title": "Project archive 01",
+    "description": "An image from the SAHAS projects archive. Confirm subject and caption before publishing.",
+    "category": "Archive",
+    "source": "https://www.sahasindia.org/projects",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 60910,
+    "local": "assets/img/sahas-project-1.jpg"
+  },
+  {
+    "file": "sahas-project-2.jpg",
+    "title": "Project archive 02",
+    "description": "An image from the SAHAS projects archive. Confirm subject and caption before publishing.",
+    "category": "Archive",
+    "source": "https://www.sahasindia.org/projects",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 52656,
+    "local": "assets/img/sahas-project-2.jpg"
+  },
+  {
+    "file": "sahas-project-3.jpg",
+    "title": "Project archive 03",
+    "description": "An image from the SAHAS projects archive. Confirm subject and caption before publishing.",
+    "category": "Archive",
+    "source": "https://www.sahasindia.org/",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 49924,
+    "local": "assets/img/sahas-project-3.jpg"
+  },
+  {
+    "file": "sahas-poster.png",
+    "title": "NEEV archive poster",
+    "description": "The archive poster containing the real NEEV emblem: a child seated on a leaf with the sun. Source for the transparent site logo.",
+    "category": "Brand",
+    "source": "https://www.sahasindia.org/",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 969641,
+    "local": "assets/img/sahas-poster.png"
+  },
+  {
+    "file": "sahas-founder.jpg",
+    "title": "Sunita Palita",
+    "description": "Portrait of the founder from the CanvasRebel interview.",
+    "category": "People",
+    "source": "https://canvasrebel.com/meet-sunita-palita",
+    "credit": "CanvasRebel / SAHAS India",
+    "license": "Editorial — confirm reuse rights",
+    "bytes": 85288,
+    "local": "assets/img/sahas-founder.jpg"
+  },
+  {
+    "file": "sahas-product-1.jpg",
+    "title": "SAHAS product 01",
+    "description": "A product photograph from the SAHAS shop — likely a handmade item from SWATI or SATWIK.",
+    "category": "Livelihood",
+    "source": "https://www.sahasindia.org/shop",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 257144,
+    "local": "assets/img/sahas-product-1.jpg"
+  },
+  {
+    "file": "sahas-product-2.jpg",
+    "title": "SAHAS product 02",
+    "description": "A second product photograph from the SAHAS shop.",
+    "category": "Livelihood",
+    "source": "https://www.sahasindia.org/shop",
+    "credit": "SAHAS India",
+    "license": "Public site — confirm reuse rights",
+    "bytes": 240497,
+    "local": "assets/img/sahas-product-2.jpg"
+  },
+  {
+    "file": "neev-logo.png",
+    "title": "NEEV emblem",
+    "description": "The real emblem extracted from the archive poster: a child seated on a leaf with the sun. Used in the header, footer and favicon.",
+    "category": "Brand",
+    "source": "https://www.sahasindia.org/",
+    "credit": "SAHAS India",
+    "license": "Derived from public archive image — confirm reuse rights",
+    "bytes": 490999,
+    "local": "assets/img/neev-logo.png"
+  }
+]
