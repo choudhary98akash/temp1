@@ -47,7 +47,7 @@ function shell(title, desc, body) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} | Neev — A SAHAS India Initiative</title>
 <meta name="description" content="${desc}">
-<meta name="theme-color" content="#12241d">
+<meta name="theme-color" content="#3b2338">
 <meta property="og:title" content="${title} | Neev">
 <meta property="og:description" content="${desc}">
 <meta property="og:type" content="website">
@@ -114,7 +114,7 @@ ${body}
       </div>
       <div class="footer-col">
         <h4>Field notes</h4>
-        <p style="font-size:.88rem;color:#bfcdc2;margin:0">Small stories from the neighbourhood, once a month. No noise.</p>
+        <p style="font-size:.88rem;color:#d5c5d1;margin:0">Small stories from the neighbourhood, once a month. No noise.</p>
         <form class="newsletter" data-form data-success="You are on the list. Welcome to the neighbourhood.">
           <label class="sr-only" for="news-email">Email address</label>
           <input id="news-email" type="email" name="email" placeholder="Your email address" required>
@@ -249,7 +249,7 @@ const home = `
         <div class="stat-block reveal"><strong data-count="500" data-suffix="+">0</strong><span>Families reached</span></div>
         <div class="stat-block reveal"><strong data-count="50" data-suffix="k">0</strong><span>Masks made</span></div>
       </div>
-      <p class="text-center reveal" style="color:#8fa795;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.1em;margin-top:40px">Figures reflect SAHAS India's documented journey to date.</p>
+      <p class="text-center reveal" style="color:#c6b4c1;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.1em;margin-top:40px">Figures reflect SAHAS India's documented journey to date.</p>
     </div>
   </section>
 
@@ -664,7 +664,7 @@ ${pageHero('Volunteer', 'Show up. <em>That’s the whole secret.</em>', 'The LAN
 <section class="section section--dark"><div class="container text-center" style="max-width:820px">
   <div class="eyebrow eyebrow--center">Why people stay</div>
   <blockquote style="font-family:var(--f-display);font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.4;letter-spacing:-.03em;margin:0 0 24px">"I came to drop off books. I stayed because a child asked me to come back next week."</blockquote>
-  <p style="color:#b9c9be;margin:0">A volunteer's first month*</p>
+  <p style="color:#d8c9d5;margin:0">A volunteer's first month*</p>
 </div></section>
 
 ${ctaBand('The network is only as wide as the people in it.', 'Bring a friend. Bring a skill. Bring nothing but an open afternoon — that counts too.', '<a class="btn btn--light" href="contact.html">Talk to a human ' + arrow + '</a>', '<a class="btn btn--ghost" href="donate.html">Give in kind</a>')}
@@ -719,7 +719,7 @@ ${pageHero('Start a Neev', 'Start a Neev in <em>your</em> neighbourhood.', 'The 
 <section class="section section--dark"><div class="container text-center" style="max-width:820px">
   <div class="eyebrow eyebrow--center">SAHAS 2.0</div>
   <blockquote style="font-family:var(--f-display);font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.4;letter-spacing:-.03em;margin:0 0 24px">"Imagine a campus where a dozen such ventures share a kitchen, a workshop, a library — and a single belief that the world is one family."</blockquote>
-  <p style="color:#b9c9be;margin:0">The long dream*</p>
+  <p style="color:#d8c9d5;margin:0">The long dream*</p>
 </div></section>
 
 ${ctaBand('Someone has to go first. Why not here?', 'The model is free. The need is real. The only missing ingredient is a person who cares enough to begin.', '<a class="btn btn--light" href="contact.html">Let’s talk ' + arrow + '</a>', '<a class="btn btn--ghost" href="about.html">Read the story</a>')}
