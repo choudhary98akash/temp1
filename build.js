@@ -315,15 +315,29 @@ const home = `
   </section>
 
   <section class="section section--dark founder founder--portrait" id="founder">
-    <div class="container founder-portrait">
-      <div class="text-center reveal">
-        <span class="eyebrow eyebrow--center">The person behind Neev</span>
+    <div class="container founder-feature">
+      <div class="founder-feature__head reveal">
+        <span class="eyebrow">The person behind Neev</span>
         <h2 class="section-title">One room. One <em>beginning.</em></h2>
+        <p class="section-sub">Sunita Palita began with a question, not an institution.</p>
       </div>
-      <figure class="founder-portrait__frame reveal" style="--d:.12s">
-        <img src="${IMG.founder}" alt="Sunita Palita, founder of SAHAS India" loading="lazy" data-fallback>
-        <figcaption><strong>Sunita Palita</strong><span>Founder · SAHAS India</span></figcaption>
-      </figure>
+      <div class="founder-feature__body">
+        <figure class="founder-feature__photo reveal">
+          <span class="founder-feature__tag">Portrait · 01</span>
+          <img src="${IMG.founder}" alt="Sunita Palita, founder of SAHAS India" loading="lazy" data-fallback>
+          <figcaption>
+            <strong>Sunita Palita</strong>
+            <span>Founder · SAHAS India</span>
+            <span class="founder-feature__place">New Delhi · 1995</span>
+          </figcaption>
+        </figure>
+        <aside class="founder-feature__notes reveal" style="--d:.12s">
+          <div class="founder-feature__note"><span>Organisation</span><strong>SAHAS India</strong></div>
+          <div class="founder-feature__note"><span>Belief</span><strong>Vasudhaiva Kutumbakam</strong></div>
+          <div class="founder-feature__note"><span>Before Neev</span><strong>Twenty years in the field</strong></div>
+          <a class="founder-feature__link" href="about.html">Read her story <span aria-hidden="true">${arrow}</span></a>
+        </aside>
+      </div>
     </div>
   </section>
 
