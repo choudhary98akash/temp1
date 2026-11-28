@@ -314,38 +314,16 @@ const home = `
     </div>
   </section>
 
-  <section class="section section--dark founder founder--door" id="founder" data-founder-door>
-    <div class="container founder-note__grid">
-      <div class="founder-door__scene reveal">
-        <div class="founder-door__frame">
-          <div class="founder-door__inside" aria-hidden="true">
-            <span>Since 1995</span>
-            <strong>Come in.</strong>
-            <span>A room, a pencil, a child.</span>
-          </div>
-          <button class="founder-door__panel" type="button" data-door-toggle aria-expanded="false" aria-controls="founder-note" aria-label="Open the door to Sunita Palita's story">
-            <img class="founder-door__bg" src="${IMG.founder}" alt="" aria-hidden="true">
-            <img class="founder-door__photo" src="${IMG.founder}" alt="Sunita Palita, founder of SAHAS India" loading="lazy" data-fallback>
-            <span class="founder-door__handle" aria-hidden="true"></span>
-            <span class="founder-door__hint" aria-hidden="true"><i>→</i><span data-door-label>Open the door</span></span>
-          </button>
-        </div>
-        <p class="founder-door__caption">Tap the door — Neev began by being let in.</p>
+  <section class="section section--dark founder founder--portrait" id="founder">
+    <div class="container founder-portrait">
+      <div class="text-center reveal">
+        <span class="eyebrow eyebrow--center">The person behind Neev</span>
+        <h2 class="section-title">One room. One <em>beginning.</em></h2>
       </div>
-      <article class="founder-note__card reveal" id="founder-note" style="--d:.12s">
-        <div class="founder-note__tape" aria-hidden="true"></div>
-        <div class="founder-note__paper">
-          <div class="founder-note__head">
-            <span class="eyebrow">A note from the founder</span>
-            <span class="founder-note__date">New Delhi · 1995</span>
-          </div>
-          <blockquote>“I didn't want to run an organisation that <em>spoke</em> about equality. I wanted one that practised it — in the way a pencil was sourced, a room was given, a child was enrolled.”</blockquote>
-          <p>Sunita Palita spent nearly twenty years in the development sector before founding SAHAS India. An anthropologist, journalist and development professional, she chose a model built on <strong>Vasudhaiva Kutumbakam</strong> — the world is one family.</p>
-          <p>Today the same spirit lives in Neev Sahas: a movement designed to be copied, shared and started again by anyone, anywhere.</p>
-          <div class="founder-note__sign">Sunita Palita<span>Founder, SAHAS India</span></div>
-          <div class="btn-row"><a class="btn btn--sun" href="about.html">Meet the team ${arrow}</a><a class="btn btn--ghost" href="stories.html">Her story</a></div>
-        </div>
-      </article>
+      <figure class="founder-portrait__frame reveal" style="--d:.12s">
+        <img src="${IMG.founder}" alt="Sunita Palita, founder of SAHAS India" loading="lazy" data-fallback>
+        <figcaption><strong>Sunita Palita</strong><span>Founder · SAHAS India</span></figcaption>
+      </figure>
     </div>
   </section>
 

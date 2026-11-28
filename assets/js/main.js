@@ -24,7 +24,6 @@
     setupHeroCanvas();
     setupHeroParallax();
     setupNetworkMap();
-    setupFounderDoor();
     setupReveal();
     setupCounters();
     setupAccordion();
@@ -318,28 +317,6 @@
       node.setAttribute('aria-label', node.dataset.title || ('Network node ' + (i + 1)));
     });
     if (nodes.length) activate(nodes[0]);
-  }
-
-  /* ---------- Founder door ---------- */
-  function setupFounderDoor() {
-    const section = $('[data-founder-door]');
-    const button = section && $('[data-door-toggle]', section);
-    if (!section || !button) return;
-
-    const label = $('[data-door-label]', button);
-    const icon = $('.founder-door__hint i', button);
-
-    button.addEventListener('click', () => {
-      const open = section.classList.toggle('is-open');
-      button.setAttribute('aria-expanded', String(open));
-      button.setAttribute('aria-label', (open ? 'Close' : 'Open') + " the door to Sunita Palita's story");
-      if (label) label.textContent = open ? 'Close the door' : 'Open the door';
-      if (icon) icon.textContent = open ? '↩' : '→';
-    });
-
-    button.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && section.classList.contains('is-open')) button.click();
-    });
   }
 
   /* ---------- Header, progress bar, back-to-top ---------- */
@@ -642,7 +619,7 @@
   function setupImageFallback() {
     $$('img[data-fallback]').forEach(img => {
       const fail = () => {
-        const holder = img.closest('.figure, .card__media, .story-card__media, .hero, .hero__founder, .founder__photo');
+        const holder = img.closest('.figure, .card__media, .story-card__media, .hero, .hero__founder, .founder__photo, .founder-portrait__frame');
         if (holder) holder.classList.add('img-fallback');
         img.style.display = 'none';
       };
