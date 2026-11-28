@@ -619,7 +619,7 @@
   function setupImageFallback() {
     $$('img[data-fallback]').forEach(img => {
       const fail = () => {
-        const holder = img.closest('.figure, .card__media, .story-card__media, .hero, .hero__founder, .founder__photo, .founder-feature__photo');
+        const holder = img.closest('.figure, .card__media, .story-card__media, .hero, .hero__founder, .founder__photo, .founder-feature__photo, .founder-plate');
         if (holder) holder.classList.add('img-fallback');
         img.style.display = 'none';
       };

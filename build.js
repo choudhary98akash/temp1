@@ -356,7 +356,13 @@ ${pageHero('About', 'The courage to <em>begin again</em>.', 'Neev grew out of SA
     <p class="lead">The proposition was radical in its simplicity: build micro-ecosystems where those with plenty of material resources, knowledge, or time share just a little with those who have less. No grand donations. No saviour complex. Just responsibility, accountability and fraternity.</p>
     <div style="margin-top:30px"><a class="text-link" href="programs.html">See what grew from it ${arrow}</a></div>
   </div>
-  <div class="reveal" style="--d:.12s">${figure(IMG.founder, 'Portrait of the founder', 'Sunita Palita · founder and president', 'figure--portrait')}</div>
+  <div class="reveal" style="--d:.12s">
+    <figure class="founder-plate">
+      <span class="founder-plate__tag">Portrait · 01</span>
+      <img src="${IMG.founder}" alt="Sunita Palita, founder and president of SAHAS India" loading="lazy" data-fallback>
+      <figcaption><strong>Sunita Palita</strong><span>Founder & president · SAHAS India</span></figcaption>
+    </figure>
+  </div>
 </div></section>
 
 <section class="section section--paper2"><div class="container">
@@ -373,7 +379,7 @@ ${pageHero('About', 'The courage to <em>begin again</em>.', 'Neev grew out of SA
 
 <section class="section section--cream"><div class="container split split--top">
   <div class="reveal"><div class="eyebrow">The timeline</div><h2 class="section-title">Thirty years, <em>one thread</em>.</h2><p class="lead">A movement that kept adapting without ever changing its mind about who change belongs to.</p>
-    ${figure(IMG.team, 'A team planning session', 'The network, in motion', 'figure--wide')}
+    ${figure(IMG.team, 'A NEEV gathering from the SAHAS India archive', 'NEEV · the network in motion', 'figure--wide')}
   </div>
   <div class="timeline reveal" style="--d:.1s">
     <div class="tl-item"><div class="tl-year">Mid 1970s – early 1990s</div><h3>Years in the field</h3><p>Sunita works across national and international development organisations, and grows disillusioned with aid that enriches the system more than the people.</p></div>
