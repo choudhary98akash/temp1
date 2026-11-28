@@ -102,6 +102,7 @@ Images are declared once in the `IMG` object at the top of `build.js`. Swap thos
 ## Design notes
 
 - Type: Fraunces (display), Manrope (body), DM Mono (labels), loaded from Google Fonts with system fallbacks.
+- Founder moment: Sunita Palita's real portrait is a hinged door that opens on click/tap, revealing the note behind it; keyboard and reduced-motion paths are included.
 - Palette: warm ivory paper, forest ink, terracotta, sun amber, sage.
 - Motion: intro curtain, animated page transitions, a live particle-network canvas on every hero, pointer parallax, magnetic buttons, 3D card tilt with light sheen, custom cursor, nav image previews, an interactive LAN map, scroll reveals, animated counters, marquee, accordion, tabs, dialog and toast. Motion-heavy effects are disabled for `prefers-reduced-motion` and coarse pointers.
 - Every image has a graceful CSS-gradient fallback, so nothing ever looks broken.

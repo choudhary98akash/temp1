@@ -24,6 +24,7 @@
     setupHeroCanvas();
     setupHeroParallax();
     setupNetworkMap();
+    setupFounderDoor();
     setupReveal();
     setupCounters();
     setupAccordion();
@@ -319,6 +320,28 @@
     if (nodes.length) activate(nodes[0]);
   }
 
+  /* ---------- Founder door ---------- */
+  function setupFounderDoor() {
+    const section = $('[data-founder-door]');
+    const button = section && $('[data-door-toggle]', section);
+    if (!section || !button) return;
+
+    const label = $('[data-door-label]', button);
+    const icon = $('.founder-door__hint i', button);
+
+    button.addEventListener('click', () => {
+      const open = section.classList.toggle('is-open');
+      button.setAttribute('aria-expanded', String(open));
+      button.setAttribute('aria-label', (open ? 'Close' : 'Open') + " the door to Sunita Palita's story");
+      if (label) label.textContent = open ? 'Close the door' : 'Open the door';
+      if (icon) icon.textContent = open ? '↩' : '→';
+    });
+
+    button.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && section.classList.contains('is-open')) button.click();
+    });
+  }
+
   /* ---------- Header, progress bar, back-to-top ---------- */
   function setupHeader() {
     const header = $('.site-header');
@@ -349,6 +372,7 @@
     toggle.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     });
     $$('.nav-link, .nav-cta', nav).forEach(link => link.addEventListener('click', close));
     document.addEventListener('click', e => {
@@ -359,6 +383,7 @@
     function close() {
       nav.classList.remove('open');
       toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
     }
 
     // Mark current page
@@ -464,10 +489,12 @@
       const p = $('.acc-panel', first);
       if (p) requestAnimationFrame(() => { p.style.maxHeight = p.scrollHeight + 'px'; });
     }
-    window.addEventListener('resize', () => {
+    function refreshOpenPanel() {
       const p = $('.acc-item.open .acc-panel');
       if (p) p.style.maxHeight = p.scrollHeight + 'px';
-    });
+    }
+    window.addEventListener('resize', refreshOpenPanel);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(refreshOpenPanel);
   }
 
   /* ---------- Tabs ---------- */

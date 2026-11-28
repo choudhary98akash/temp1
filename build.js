@@ -314,14 +314,25 @@ const home = `
     </div>
   </section>
 
-  <section class="section section--dark founder founder--note">
+  <section class="section section--dark founder founder--door" id="founder" data-founder-door>
     <div class="container founder-note__grid">
-      <div class="founder-note__stage reveal">
-        <img class="founder-note__bg" src="${IMG.founder}" alt="" aria-hidden="true">
-        <img class="founder-note__photo" src="${IMG.founder}" alt="Sunita Palita, founder of SAHAS India" loading="lazy" data-fallback>
-        <div class="founder-note__stamp"><img src="assets/img/neev-logo.png" alt=""><span>NEEV · 1995</span></div>
+      <div class="founder-door__scene reveal">
+        <div class="founder-door__frame">
+          <div class="founder-door__inside" aria-hidden="true">
+            <span>Since 1995</span>
+            <strong>Come in.</strong>
+            <span>A room, a pencil, a child.</span>
+          </div>
+          <button class="founder-door__panel" type="button" data-door-toggle aria-expanded="false" aria-controls="founder-note" aria-label="Open the door to Sunita Palita's story">
+            <img class="founder-door__bg" src="${IMG.founder}" alt="" aria-hidden="true">
+            <img class="founder-door__photo" src="${IMG.founder}" alt="Sunita Palita, founder of SAHAS India" loading="lazy" data-fallback>
+            <span class="founder-door__handle" aria-hidden="true"></span>
+            <span class="founder-door__hint" aria-hidden="true"><i>→</i><span data-door-label>Open the door</span></span>
+          </button>
+        </div>
+        <p class="founder-door__caption">Tap the door — Neev began by being let in.</p>
       </div>
-      <article class="founder-note__card reveal" style="--d:.12s">
+      <article class="founder-note__card reveal" id="founder-note" style="--d:.12s">
         <div class="founder-note__tape" aria-hidden="true"></div>
         <div class="founder-note__paper">
           <div class="founder-note__head">
@@ -496,7 +507,7 @@ ${pageHero('Impact', 'Change you can <em>count</em>.', 'We believe in open books
 
 <section class="section section--cream"><div class="container">
   <div class="reveal"><div class="eyebrow">An open ledger</div><h2 class="section-title">Sample <em>disclosure</em>.</h2><p class="section-sub">A real NGO should be able to show its work. This table is a template for the format we publish once live accounts are connected.</p></div>
-  <div style="overflow-x:auto;margin-top:36px" class="reveal"><table class="ledger">
+  <div class="ledger-scroll reveal" role="region" tabindex="0" aria-label="Sample ledger — scroll horizontally to see all columns"><table class="ledger">
     <thead><tr><th>Period</th><th>Resources shared*</th><th>Families reached*</th><th>Primary focus</th><th>Status</th></tr></thead>
     <tbody>
       <tr><td>2019–20</td><td>₹18.4 lakh</td><td>82</td><td>Kitchen + tailoring</td><td>Illustrative</td></tr>
@@ -506,6 +517,7 @@ ${pageHero('Impact', 'Change you can <em>count</em>.', 'We believe in open books
       <tr><td>2023–24</td><td>₹31.2 lakh</td><td>184</td><td>Documentation + franchise</td><td>Illustrative</td></tr>
     </tbody>
   </table></div>
+  <p class="scroll-hint" aria-hidden="true">Swipe to see all columns →</p>
 </div></section>
 
 <section class="section section--dark"><div class="container">
@@ -677,7 +689,7 @@ ${pageHero('Start a Neev', 'Start a Neev in <em>your</em> neighbourhood.', 'The 
 
 <section class="section section--paper2"><div class="container">
   <div class="text-center reveal"><div class="eyebrow eyebrow--center">The path</div><h2 class="section-title">Five steps from <em>idea to action</em>.</h2></div>
-  <div class="grid-4 steps" style="grid-template-columns:repeat(5,1fr);margin-top:58px">
+  <div class="grid-4 steps steps--five" style="margin-top:58px">
     <div class="step reveal"><div class="step__num">01</div><h3>Notice</h3><p>Walk your street. What is missing — books, meals, skills, income, a safe place to learn?</p></div>
     <div class="step reveal"><div class="step__num">02</div><h3>Map</h3><p>Write down who nearby has a little of what is missing. Shopkeepers, professionals, parents.</p></div>
     <div class="step reveal"><div class="step__num">03</div><h3>Ask small</h3><p>Request a fraction, not a fortune. Twelve boxes. Four taps. One afternoon.</p></div>

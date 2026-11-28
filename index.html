@@ -201,14 +201,25 @@
     </div>
   </section>
 
-  <section class="section section--dark founder founder--note">
+  <section class="section section--dark founder founder--door" id="founder" data-founder-door>
     <div class="container founder-note__grid">
-      <div class="founder-note__stage reveal">
-        <img class="founder-note__bg" src="assets/img/sahas-founder.jpg" alt="" aria-hidden="true">
-        <img class="founder-note__photo" src="assets/img/sahas-founder.jpg" alt="Sunita Palita, founder of SAHAS India" loading="lazy" data-fallback>
-        <div class="founder-note__stamp"><img src="assets/img/neev-logo.png" alt=""><span>NEEV · 1995</span></div>
+      <div class="founder-door__scene reveal">
+        <div class="founder-door__frame">
+          <div class="founder-door__inside" aria-hidden="true">
+            <span>Since 1995</span>
+            <strong>Come in.</strong>
+            <span>A room, a pencil, a child.</span>
+          </div>
+          <button class="founder-door__panel" type="button" data-door-toggle aria-expanded="false" aria-controls="founder-note" aria-label="Open the door to Sunita Palita's story">
+            <img class="founder-door__bg" src="assets/img/sahas-founder.jpg" alt="" aria-hidden="true">
+            <img class="founder-door__photo" src="assets/img/sahas-founder.jpg" alt="Sunita Palita, founder of SAHAS India" loading="lazy" data-fallback>
+            <span class="founder-door__handle" aria-hidden="true"></span>
+            <span class="founder-door__hint" aria-hidden="true"><i>→</i><span data-door-label>Open the door</span></span>
+          </button>
+        </div>
+        <p class="founder-door__caption">Tap the door — Neev began by being let in.</p>
       </div>
-      <article class="founder-note__card reveal" style="--d:.12s">
+      <article class="founder-note__card reveal" id="founder-note" style="--d:.12s">
         <div class="founder-note__tape" aria-hidden="true"></div>
         <div class="founder-note__paper">
           <div class="founder-note__head">
