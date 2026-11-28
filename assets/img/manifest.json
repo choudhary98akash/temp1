@@ -77,17 +77,6 @@
     "local": "assets/img/sahas-project-2.jpg"
   },
   {
-    "file": "sahas-project-3.jpg",
-    "title": "Project archive 03",
-    "description": "An image from the SAHAS projects archive. Confirm subject and caption before publishing.",
-    "category": "Archive",
-    "source": "https://www.sahasindia.org/",
-    "credit": "SAHAS India",
-    "license": "Public site — confirm reuse rights",
-    "bytes": 49924,
-    "local": "assets/img/sahas-project-3.jpg"
-  },
-  {
     "file": "sahas-poster.png",
     "title": "NEEV archive poster",
     "description": "The archive poster containing the real NEEV emblem: a child seated on a leaf with the sun. Source for the transparent site logo.",

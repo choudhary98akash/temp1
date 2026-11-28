@@ -18,7 +18,7 @@ const IMG = {
   founder:   'assets/img/sahas-founder.jpg',
   community: 'assets/img/sahas-neev-group.jpg',
   hands:     'assets/img/sahas-neev-trainers.png',
-  volunteer: 'assets/img/sahas-project-3.jpg',
+  volunteer: 'assets/img/sahas-neev-group.jpg',
   child:     'assets/img/sahas-project-1.jpg',
   workshop:  'assets/img/sahas-neev-trainers.png',
   teacher:   'assets/img/sahas-project-2.jpg',
@@ -83,7 +83,7 @@ function shell(title, desc, body) {
       <a class="nav-link" href="stories.html" data-preview="assets/img/sahas-project-1.jpg" data-preview-label="Stories · field notes">Stories</a>
       <a class="nav-link" href="gallery.html" data-preview="assets/img/sahas-product-2.jpg" data-preview-label="Gallery · real images">Gallery</a>
       <a class="nav-link" href="start-a-neev.html" data-preview="assets/img/sahas-project-2.jpg" data-preview-label="Start a Neev · the playbook">Start a Neev</a>
-      <a class="nav-link" href="volunteer.html" data-preview="assets/img/sahas-project-3.jpg" data-preview-label="Volunteer · show up">Volunteer</a>
+      <a class="nav-link" href="volunteer.html" data-preview="assets/img/sahas-neev-group.jpg" data-preview-label="Volunteer · show up">Volunteer</a>
       <a class="nav-link" href="contact.html" data-preview="assets/img/sahas-mural.jpg" data-preview-label="Contact · find us">Contact</a>
       <a class="nav-link nav-cta btn btn--primary" href="donate.html" data-preview="assets/img/sahas-product-1.jpg" data-preview-label="Donate · give in kind">Donate ${arrow}</a>
     </nav>
@@ -821,7 +821,7 @@ const pages = [
   ['programs.html', 'Our programs', 'NEEV, SATWIK and SWATI — three grassroots programs in education, kitchens and tailoring that grew from one shared idea.', programs],
   ['impact.html', 'Our impact', 'Documented outcomes, a sample open ledger and the human stories behind three decades of grassroots work.', impact],
   ['stories.html', 'Field notes', 'Illustrative stories from the neighbourhood — education, livelihoods, community and everyday courage.', stories],
-  ['gallery.html', 'Image library', 'Twenty-four local images: real SAHAS archive photography plus curated placeholders, with captions and credits.', gallery],
+  ['gallery.html', 'Image library', `${manifest.length} local images: real SAHAS archive photography plus curated placeholders, with captions and credits.`, gallery],
   ['donate.html', 'Give in kind or fund a need', 'Two ways to join the Neev network: donate resources in kind, or pool a small contribution for a specific need.', donate],
   ['volunteer.html', 'Volunteer', 'Six ways to give your time and skill to a neighbourhood network — from teaching to storytelling to tech.', volunteer],
   ['start-a-neev.html', 'Start a Neev', 'The social franchise model: a free playbook and lifelong support to start your own Neev, with no strings attached.', start],

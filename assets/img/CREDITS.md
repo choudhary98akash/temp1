@@ -9,7 +9,6 @@ Every image here comes from SAHAS India’s public website or published intervie
 - **sahas-mural.jpg** — Outside mural. Source: https://www.sahasindia.org/aboutus. Credit: SAHAS India. Licence: Public site — confirm reuse rights.
 - **sahas-project-1.jpg** — Project archive 01. Source: https://www.sahasindia.org/projects. Credit: SAHAS India. Licence: Public site — confirm reuse rights.
 - **sahas-project-2.jpg** — Project archive 02. Source: https://www.sahasindia.org/projects. Credit: SAHAS India. Licence: Public site — confirm reuse rights.
-- **sahas-project-3.jpg** — Project archive 03. Source: https://www.sahasindia.org/. Credit: SAHAS India. Licence: Public site — confirm reuse rights.
 - **sahas-poster.png** — NEEV archive poster. Source: https://www.sahasindia.org/. Credit: SAHAS India. Licence: Public site — confirm reuse rights.
 - **sahas-founder.jpg** — Sunita Palita. Source: https://canvasrebel.com/meet-sunita-palita. Credit: CanvasRebel / SAHAS India. Licence: Editorial — confirm reuse rights.
 - **sahas-product-1.jpg** — SAHAS product 01. Source: https://www.sahasindia.org/shop. Credit: SAHAS India. Licence: Public site — confirm reuse rights.
